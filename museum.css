@@ -127,3 +127,17 @@ html[data-theme=dark] .museum-link{color:#f1ce8e}
 .museum-geo-city{display:flex;gap:16px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px}
 .museum-geo-city>span{font:600 28px Georgia,serif;color:#aa8550}.museum-geo-city h3{margin:0 0 8px}.museum-geo-city p{margin:0 0 12px}
 .v9-museum-quiz fieldset{margin-bottom:14px}.v9-quiz-feedback li{margin:12px 0}.v9-quiz-feedback p{margin:5px 0}.v9-museum-quiz #museumQuizResult:not(:empty){margin-top:18px;border-top:1px solid var(--line);padding-top:15px}
+
+/* Подробная биография / толық өмірбаян */
+.museum-biography{background:var(--m-paper);border:1px solid var(--m-border);border-radius:14px;padding:clamp(20px,4vw,48px);margin:0 0 36px;box-shadow:0 8px 24px #7455270c}
+.museum-bio-intro{max-width:880px;margin:0 0 28px;padding-bottom:22px;border-bottom:1px solid var(--m-border)}
+.museum-bio-intro h3{font-size:clamp(26px,3vw,39px);font-weight:400;margin:0 0 12px;color:var(--m-ink)}
+.museum-bio-intro p{margin:0;color:var(--m-mute);line-height:1.6}
+.museum-bio-chapter{display:grid;grid-template-columns:minmax(100px,135px) minmax(0,1fr);gap:24px;border-bottom:1px solid var(--m-border);padding:24px 0;max-width:1000px}
+.museum-bio-chapter:last-child{border-bottom:0;padding-bottom:0}
+.museum-bio-year{font:700 19px/1.4 Georgia,serif;color:var(--m-brass);padding-top:4px;font-variant-numeric:tabular-nums}
+.museum-bio-chapter h4{font:600 clamp(21px,2.5vw,27px)/1.25 Georgia,serif;margin:0 0 14px;color:var(--m-ink)}
+.museum-bio-chapter p:not(.museum-source){font-size:16px;line-height:1.8;margin:0 0 10px;color:var(--m-ink);max-width:78ch}
+.museum-bio-chapter .museum-source{margin:12px 0 0}
+@media(max-width:650px){.museum-bio-chapter{grid-template-columns:1fr;gap:8px;padding:20px 0}.museum-bio-chapter p:not(.museum-source){font-size:15px;line-height:1.68}.museum-bio-year{font-size:16px}}
+@media print{.museum-biography{box-shadow:none;padding:16px}.museum-bio-chapter h4{break-after:avoid}}
