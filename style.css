@@ -83,7 +83,7 @@ html[data-theme=dark]{--bg:#0e1826;--paper:#17273c;--ink:#eff5fb;--muted:#aebfd1
 @media(max-width:850px){.home-intro{grid-template-columns:1fr;padding:20px;gap:16px}.category-grid{grid-template-columns:repeat(2,1fr)}.grade-grid{grid-template-columns:repeat(6,1fr)}.header nav{gap:15px}.library-banner{border-radius:14px}}@media(max-width:440px){.home-intro{padding:16px}.grade-grid{grid-template-columns:repeat(4,1fr)}.category-tile{padding:12px}.brand-emblem{width:42px;height:42px}}
 
 /* 7.0 Academic Premium — editorial paper, midnight and brass */
-html{--bg:#f5f2eb;--paper:#fffdf8;--ink:#15273a;--muted:#706d65;--line:#e2d8c6;--soft:#eee8dc;--green:#16365c;--accent:#a57936;--shadow:0 5px 22px #3e30200a;--danger:#a83e35;color-scheme:light}
+:root{--bg:#f5f2eb;--paper:#fffdf8;--ink:#15273a;--muted:#706d65;--line:#e2d8c6;--soft:#eee8dc;--green:#16365c;--accent:#a57936;--shadow:0 5px 22px #3e30200a;--danger:#a83e35;color-scheme:light}
 html[data-theme=dark]{--bg:#0c1724;--paper:#142235;--ink:#f5f0e5;--muted:#b7b7b0;--line:#3e4450;--soft:#223246;--green:#365c87;--accent:#d4af69;--shadow:0 5px 22px #0003;color-scheme:dark}
 body{font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
 .wrap{width:min(1440px,calc(100% - 100px))}
@@ -219,3 +219,5 @@ footer .foot{color:#c7c2ba}
  #app[data-page=auezov] .hero .hero-copy{max-width:100%;padding:30px 18px;background:#08172488}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+@media(min-width:621px){.academic-copy p{max-width:490px;font-size:clamp(18px,1.8vw,27px)}}
